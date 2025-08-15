@@ -1,0 +1,315 @@
+.section {
+  padding: 6rem 1rem;
+  background: linear-gradient(to bottom, #f9fafb 0%, #ffffff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.content {
+  flex: 1;
+}
+
+.sectionHeader {
+  margin-bottom: 2rem;
+}
+
+.subtitle {
+  display: inline-block;
+  color: #f97316;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+}
+
+.title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-family: "Playfair Display", serif;
+}
+
+.titleHighlight {
+  color: #f97316;
+}
+
+.text {
+  color: #4b5563;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.highlightBox {
+  background-color: #fff7ed;
+  border-left: 4px solid #f97316;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin: 2rem 0;
+  position: relative;
+}
+
+.quoteIcon {
+  position: absolute;
+  top: 0.5rem;
+  left: 1rem;
+  font-size: 3rem;
+  color: rgba(249, 115, 22, 0.1);
+  font-family: serif;
+  line-height: 1;
+}
+
+.highlightText {
+  color: #1f2937;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  position: relative;
+  z-index: 1;
+  padding-left: 1rem;
+}
+
+.quoteAuthor {
+  color: #f97316;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.statItem {
+  text-align: center;
+  background-color: white;
+  padding: 2rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(249, 115, 22, 0.1);
+}
+
+.statItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.statIcon {
+  width: 3rem;
+  height: 3rem;
+  background-color: #ffedd5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.icon {
+  color: #f97316;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.statNumber {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primaryButton {
+  background: linear-gradient(to right, #f97316, #ea580c);
+  color: white;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(249, 115, 22, 0.2);
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(249, 115, 22, 0.3);
+}
+
+.secondaryButton {
+  background: white;
+  color: #f97316;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  border: 2px solid #f97316;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  background-color: #fff7ed;
+  transform: translateY(-2px);
+}
+
+.imageContainer {
+  position: relative;
+  flex: 0 0 45%;
+}
+
+.imageWrapper {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent 50%);
+}
+
+.ratingBadge {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 2;
+}
+
+.awardIcon {
+  color: #f59e0b;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.ratingContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.ratingStars {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.starIcon {
+  color: #fbbf24;
+  font-size: 1rem;
+}
+
+.ratingScore {
+  font-weight: 700;
+  color: #1f2937;
+  font-size: 1.25rem;
+}
+
+.ratingLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.experienceBadge {
+  position: absolute;
+  bottom: -1.5rem;
+  right: 2rem;
+  background: linear-gradient(to right, #f97316, #ea580c);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  z-index: 2;
+}
+
+.experienceYears {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.experienceText {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 8rem 2rem;
+  }
+
+  .container {
+    flex-direction: row;
+    align-items: center;
+    gap: 5rem;
+  }
+
+  .title {
+    font-size: 3rem;
+  }
+
+  .stats {
+    margin: 3rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+  }
+}
